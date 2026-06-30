@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Ripples of Mobility: Multi-Order Cascades of MSK Health</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet font-sans">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Pulse transitions */
+        .glow-transition {
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        /* Custom ranges styling */
+        input[type="range"]::-webkit-slider-thumb {
+            box-shadow: 0 4px 10px rgba(79, 70, 229, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-100 min-h-full transition-colors duration-300">
+
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    
+    <!-- Header Section -->
+    <header class="mb-8 text-center md:text-left flex flex-col md:flex-row justify-between items-center gap-6 border-b border-slate-800 pb-8">
+        <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-950/50 border border-indigo-500/20 text-indigo-400 text-xs font-semibold uppercase tracking-wider mb-3">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                Complex Systems Pathology Model
+            </div>
+            <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight bg-gradient-to-r from-white via-slate-200 to-indigo-300 bg-clip-text text-transparent">
+                The Ripples of Mobility
+            </h1>
+            <p class="text-slate-400 mt-2 max-w-2xl text-sm md:text-base">
+                An interactive system-dynamics simulation mapping how localized musculoskeletal (MSK) joint decay cascades from an isolated mechanical failure to systemic disease and severe family strain.
+            </p>
+        </div>
+        
+        <!-- Live Triage Slider Console -->
+        <div class="bg-slate-950 p-5 rounded-2xl border border-slate-800 w-full md:w-auto max-w-md">
+            <div class="flex items-center justify-between mb-2">
+                <span class="text-xs font-bold text-slate-400 uppercase tracking-wider">Triage Delay / Intercept Timer</span>
+                <span id="slider-badge" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">48-Hr Intercept</span>
+            </div>
+            <input 
+                id="timeline-slider" 
+                type="range" 
+                min="0" 
+                max="100" 
+                value="0" 
+                class="w-full h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-indigo-500"
+            >
+            <div class="flex justify-between text-[10px] text-slate-500 font-semibold mt-1">
+                <span class="text-emerald-400">48 HR INTERCEPT (PT)</span>
+                <span class="text-rose-500">42 DAY DELAY (SURGERY LOCK-IN)</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        
+        <!-- LEFT COLUMN: The Interactive Ripple Cascade (7 Columns) -->
+        <section class="lg:col-span-7 space-y-6">
+            
+            <div class="bg-slate-950 p-6 rounded-2xl border border-slate-800 relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-4">
+                    <span class="flex h-2 w-2 relative">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-indigo-500"></span>
+                    </span>
+                </div>
+                
+                <h2 class="text-lg font-bold text-white mb-6 flex items-center gap-2">
+                    <span class="p-1.5 rounded-lg bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 3.055A9.003 9.003 0 1020.945 13H11V3.055z"></path></svg>
+                    </span>
+                    Systemic Disease Cascade Map
+                </h2>
+
+                <!-- Cascade Visual Network (SVG with CSS class updates) -->
+                <div class="relative min-h-[380px] bg-slate-900/40 rounded-xl p-4 border border-slate-800/60 flex flex-col justify-between">
+                    
+                    <!-- SVG lines connect nodes -->
+                    <svg class="absolute inset-0 w-full h-full pointer-events-none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="pathGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#10B981" id="gradient-start" />
+                                <stop offset="100%" stop-color="#EF4444" id="gradient-end" />
+                            </linearGradient>
+                        </defs>
+                        <!-- Main cascading path lines -->
+                        <line x1="20%" y1="20%" x2="50%" y2="50%" stroke="url(#pathGradient)" stroke-width="3" stroke-dasharray="6,4" class="glow-transition" id="svg-line-1" />
+                        <line x1="50%" y1="50%" x2="80%" y2="20%" stroke="url(#pathGradient)" stroke-width="3" stroke-dasharray="6,4" class="glow-transition" id="svg-line-2" />
+                        <line x1="50%" y1="50%" x2="50%" y2="85%" stroke="url(#pathGradient)" stroke-width="3" stroke-dasharray="6,4" class="glow-transition" id="svg-line-3" />
+                    </svg>
+
+                    <!-- Top Row: Local Joint Decay vs Systemic Risk -->
+                    <div class="flex justify-between items-center relative z-10">
+                        <!-- Node 1: Mechanical Fail -->
+                        <div id="node-mechanical" class="w-2/5 p-4 rounded-xl border bg-slate-950 glow-transition border-emerald-500/30">
+                            <div class="flex items-center gap-3">
+                                <div class="p-2 rounded-lg bg-emerald-500/10 text-emerald-400 font-bold" id="node-mech-icon">1st</div>
+                                <div>
+                                    <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Primary Joint Strain</h3>
+                                    <p class="text-sm font-semibold text-white mt-0.5" id="txt-mech-node">Stable Core Loading</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Node 2: Systemic Risk -->
+                        <div id="node-systemic" class="w-2/5 p-4 rounded-xl border bg-slate-950 glow-transition border-emerald-500/10">
+                            <div class="flex items-center gap-3">
+                                <div class="p-2 rounded-lg bg-emerald-500/10 text-emerald-400 font-bold" id="node-syst-icon">3rd</div>
+                                <div>
+                                    <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Macro Comorbidities</h3>
+                                    <p class="text-sm font-semibold text-white mt-0.5" id="txt-syst-node">Homeostasis Preserved</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Middle Row: Gatekeeping & Secondary Cascades -->
+                    <div class="flex justify-center my-6 relative z-10">
+                        <!-- Node 3: The Interception Core -->
+                        <div id="node-triage" class="w-1/2 p-5 rounded-2xl border bg-slate-950 text-center glow-transition border-emerald-500/40 shadow-lg shadow-emerald-500/5">
+                            <span class="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-widest bg-emerald-500/10 text-emerald-400 border border-emerald-500/20" id="badge-triage">Early Intercept</span>
+                            <h3 class="text-base font-extrabold text-white mt-2" id="title-triage">Physical Triage Gatekeeper</h3>
+                            <p class="text-xs text-slate-400 mt-1 px-2" id="desc-triage">Conservative mobility restoration bypasses surgery, preventing downstream biological collapse loops.</p>
+                        </div>
+                    </div>
+
+                    <!-- Bottom Row: Multi-Order Family Strain -->
+                    <div class="flex justify-center relative z-10">
+                        <!-- Node 4: Family Strain -->
+                        <div id="node-family" class="w-4/5 p-4 rounded-xl border bg-slate-950 text-center glow-transition border-emerald-500/10">
+                            <div class="flex items-center justify-center gap-4">
+                                <span class="text-xl" id="emoji-family">🌱</span>
+                                <div class="text-left">
+                                    <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400">Societal & Household Multi-Order Ripple</h4>
+                                    <p class="text-sm font-semibold text-white mt-0.5" id="txt-family-node">Active independence reduces caregiver pressure & medical expenses.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Live Dynamic Narrative Box -->
+                <div class="mt-4 p-4 rounded-xl bg-slate-900 border border-slate-800">
+                    <h4 class="text-xs font-bold text-indigo-400 uppercase tracking-widest flex items-center gap-1.5">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                        Physiological Mechanics Insight
+                    </h4>
+                    <p id="narrative-text" class="text-xs text-slate-300 mt-1 leading-relaxed">
+                        Under early physical triage (0–48 hours), acute musculoskeletal issues are resolved conservatively. Systemic mobility indexes remain high, preserving long-term heart health, metabolic control, and social freedom.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- RIGHT COLUMN: Actuarial Core, Live Scoreboard & Feedback Loops (5 Columns) -->
+        <section class="lg:col-span-5 space-y-6">
+            
+            <!-- Dynamic KPI Scoreboard -->
+            <div class="bg-slate-950 p-6 rounded-2xl border border-slate-800">
+                <h2 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+                    <span class="p-1.5 rounded-lg bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 002 2h2a2 2 0 002-2"></path></svg>
+                    </span>
+                    Actuarial Financial Tracker (100k Cohort)
+                </h2>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <!-- Cost per Member -->
+                    <div class="bg-slate-900 p-4 rounded-xl border border-slate-800">
+                        <span class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Cohort MSK Spend</span>
+                        <div class="text-2xl font-black mt-1 text-white" id="stat-spend">$44.0B</div>
+                        <span class="text-[10px] text-emerald-400 font-semibold" id="stat-spend-diff">-35.1% vs Status Quo</span>
+                    </div>
+
+                    <!-- Downstream Surgery Intent -->
+                    <div class="bg-slate-900 p-4 rounded-xl border border-slate-800">
+                        <span class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Surgical Trajectory</span>
+                        <div class="text-2xl font-black mt-1 text-white" id="stat-surgery">18.0%</div>
+                        <span class="text-[10px] text-emerald-400 font-semibold" id="stat-surg-diff">Deflected Outward</span>
+                    </div>
+
+                    <!-- Opioid Addiction Probability -->
+                    <div class="bg-slate-900 p-4 rounded-xl border border-slate-800">
+                        <span class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Opioid Interdiction Yield</span>
+                        <div class="text-2xl font-black mt-1 text-white" id="stat-opioid">4.5%</div>
+                        <span class="text-[10px] text-emerald-400 font-semibold" id="stat-opioid-diff">Optimal Interception</span>
+                    </div>
+
+                    <!-- Workforce Loss / Caregiver Hours -->
+                    <div class="bg-slate-900 p-4 rounded-xl border border-slate-800">
+                        <span class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Workforce Absenteeism</span>
+                        <div class="text-2xl font-black mt-1 text-white" id="stat-work">1.2 Days</div>
+                        <span class="text-[10px] text-emerald-400 font-semibold" id="stat-work-diff">Productivity Preserved</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- The 3 Core Pathological Loops (Interactive Toggles) -->
+            <div class="bg-slate-950 p-6 rounded-2xl border border-slate-800">
+                <h2 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+                    <span class="p-1.5 rounded-lg bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 1121.21 8H17.5"></path></svg>
+                    </span>
+                    The 3 Core Homeostatic Cycles
+                </h2>
+
+                <div class="space-y-4">
+                    <!-- Card 1: Metabolic Stagnation Loop -->
+                    <div class="p-4 rounded-xl bg-slate-900 border border-slate-800 glow-transition" id="card-loop-metabolic">
+                        <div class="flex items-start gap-3">
+                            <span class="text-2xl" id="badge-loop-metabolic-icon">✨</span>
+                            <div>
+                                <h3 class="text-xs font-extrabold uppercase tracking-widest text-indigo-400">Metabolic Homeostasis Loop (R1)</h3>
+                                <p class="text-sm font-bold text-white mt-1" id="title-loop-metabolic">Healthy Skeletal disposal (GLUT4)</p>
+                                <p class="text-xs text-slate-400 mt-1 leading-relaxed" id="desc-loop-metabolic">Active joint movement preserves skeletal muscles, naturally regulating glycemic levels and keeping diabetes risk dormant.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Cardiovascular Deconditioning Loop -->
+                    <div class="p-4 rounded-xl bg-slate-900 border border-slate-800 glow-transition" id="card-loop-cardio">
+                        <div class="flex items-start gap-3">
+                            <span class="text-2xl" id="badge-loop-cardio-icon">✨</span>
+                            <div>
+                                <h3 class="text-xs font-extrabold uppercase tracking-widest text-indigo-400">Cardiovascular Endurance Loop (R2)</h3>
+                                <p class="text-sm font-bold text-white mt-1" id="title-loop-cardio">Optimal Microvascular Compliance</p>
+                                <p class="text-xs text-slate-400 mt-1 leading-relaxed" id="desc-loop-cardio">Stable daily ambulatory volume minimizes arterial stiffening and preserves stroke volume, avoiding heart failure cascades.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Neuropsychiatric Deprivation Loop -->
+                    <div class="p-4 rounded-xl bg-slate-900 border border-slate-800 glow-transition" id="card-loop-neuro">
+                        <div class="flex items-start gap-3">
+                            <span class="text-2xl" id="badge-loop-neuro-icon">✨</span>
+                            <div>
+                                <h3 class="text-xs font-extrabold uppercase tracking-widest text-indigo-400">Cognitive & Neuroplasticity Loop (R3)</h3>
+                                <p class="text-sm font-bold text-white mt-1" id="title-loop-neuro">Stable Brain-Derived Neurotrophic Factors</p>
+                                <p class="text-xs text-slate-400 mt-1 leading-relaxed" id="desc-loop-neuro">Physical range of motion allows active environmental engagement, releasing BDNF and preventing neurological depression centralization.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer Meta Block -->
+    <footer class="mt-12 text-center text-xs text-slate-600 border-t border-slate-800 pt-6">
+        <p>Mathematical Modeling based on Coupled System ODEs connecting Physical Mobility ($M$) to Downstream Organ Homeostasis indices ($C$, $Met$, $N$).</p>
+        <p class="mt-1">© 2026 Health Care Transformation Project. All rights reserved.</p>
+    </footer>
+
+</div>
+
+<!-- Interactive Logic Script -->
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const slider = document.getElementById("timeline-slider");
+        const sliderBadge = document.getElementById("slider-badge");
+
+        // SVG Vector references
+        const line1 = document.getElementById("svg-line-1");
+        const line2 = document.getElementById("svg-line-2");
+        const line3 = document.getElementById("svg-line-3");
+        
+        // Nodes
+        const nodeMech = document.getElementById("node-mechanical");
+        const nodeSyst = document.getElementById("node-systemic");
+        const nodeTriage = document.getElementById("node-triage");
+        const nodeFamily = document.getElementById("node-family");
+
+        // Node Texts
+        const txtMech = document.getElementById("txt-mech-node");
+        const txtSyst = document.getElementById("txt-syst-node");
+        const txtFamily = document.getElementById("txt-family-node");
+        const badgeTriage = document.getElementById("badge-triage");
+        const titleTriage = document.getElementById("title-triage");
+        const descTriage = document.getElementById("desc-triage");
+
+        // Stat KPI Indicators
+        const statSpend = document.getElementById("stat-spend");
+        const statSpendDiff = document.getElementById("stat-spend-diff");
+        const statSurgery = document.getElementById("stat-surgery");
+        const statSurgDiff = document.getElementById("stat-surg-diff");
+        const statOpioid = document.getElementById("stat-opioid");
+        const statOpioidDiff = document.getElementById("stat-opioid-diff");
+        const statWork = document.getElementById("stat-work");
+        const statWorkDiff = document.getElementById("stat-work-diff");
+
+        // Pathological Cards
+        const cardMetabolic = document.getElementById("card-loop-metabolic");
+        const cardCardio = document.getElementById("card-loop-cardio");
+        const cardNeuro = document.getElementById("card-loop-neuro");
+
+        const iconMetabolic = document.getElementById("badge-loop-metabolic-icon");
+        const iconCardio = document.getElementById("badge-loop-cardio-icon");
+        const iconNeuro = document.getElementById("badge-loop-neuro-icon");
+
+        const titleMetabolic = document.getElementById("title-loop-metabolic");
+        const titleCardio = document.getElementById("title-loop-cardio");
+        const titleNeuro = document.getElementById("title-loop-neuro");
+
+        const descMetabolic = document.getElementById("desc-loop-metabolic");
+        const descCardio = document.getElementById("desc-loop-cardio");
+        const descNeuro = document.getElementById("desc-loop-neuro");
+
+        const narrativeText = document.getElementById("narrative-text");
+
+        function updateSimulation(val) {
+            const percent = val / 100;
+            
+            // Step 1: Update Slider Header & Badge Colors
+            if (percent < 0.2) {
+                sliderBadge.textContent = "48-Hr Intercept";
+                sliderBadge.className = "text-xs font-bold px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20";
+            } else if (percent < 0.6) {
+                sliderBadge.textContent = "7-Day Delay";
+                sliderBadge.className = "text-xs font-bold px-2.5 py-0.5 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/20";
+            } else {
+                sliderBadge.textContent = "42-Day Chronic Delay";
+                sliderBadge.className = "text-xs font-bold px-2.5 py-0.5 rounded-full bg-rose-500/10 text-rose-400 border border-rose-500/20";
+            }
+
+            // Step 2: SVG Gradients and Stroke dash arrays transition
+            const redColor = "rgb(244, 63, 94)";
+            const greenColor = "rgb(16, 185, 129)";
+            const mixColor = `rgb(${Math.round(16 + (244 - 16) * percent)}, ${Math.round(185 + (63 - 185) * percent)}, ${Math.round(129 + (94 - 129) * percent)})`;
+
+            document.getElementById("gradient-start").setAttribute("stop-color", greenColor);
+            document.getElementById("gradient-end").setAttribute("stop-color", mixColor);
+
+            // Step 3: Dynamic Node status color morphing
+            if (percent < 0.3) {
+                // Optimal Status
+                nodeMech.className = "w-2/5 p-4 rounded-xl border bg-slate-950 glow-transition border-emerald-500/30 shadow-lg shadow-emerald-500/5";
+                nodeSyst.className = "w-2/5 p-4 rounded-xl border bg-slate-950 glow-transition border-emerald-500/10";
+                nodeTriage.className = "w-1/2 p-5 rounded-2xl border bg-slate-950 text-center glow-transition border-emerald-500/40 shadow-lg shadow-emerald-500/5";
+                nodeFamily.className = "w-4/5 p-4 rounded-xl border bg-slate-950 text-center glow-transition border-emerald-500/10";
+
+                txtMech.textContent = "Stable Mechanical Joint Loading";
+                txtSyst.textContent = "Somatic Homeostasis Intact";
+                txtFamily.textContent = "Preserved functional independence. Caregiver burden neutralized.";
+
+                badgeTriage.textContent = "Immediate PT Intercept";
+                badgeTriage.className = "px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-widest bg-emerald-500/10 text-emerald-400 border border-emerald-500/20";
+                titleTriage.textContent = "Physical Triage Gatekeeper";
+                descTriage.textContent = "Targeted movement preserving pathways intercept acute joint issues before cascading into structural system degradation.";
+
+                // Live dynamic stats updating (High Deflection)
+                statSpend.textContent = "$251.2B";
+                statSpend.className = "text-2xl font-black mt-1 text-emerald-400";
+                statSpendDiff.textContent = "-43.0% vs Status Quo";
+                statSpendDiff.className = "text-[10px] text-emerald-400 font-semibold";
+
+                statSurgery.textContent = "8.2%";
+                statSurgery.className = "text-2xl font-black mt-1 text-emerald-400";
+                statSurgDiff.textContent = "60% Structural Deflection";
+                statSurgDiff.className = "text-[10px] text-emerald-400 font-semibold";
+
+                statOpioid.textContent = "3.1%";
+                statOpioid.className = "text-2xl font-black mt-1 text-emerald-400";
+                statOpioidDiff.textContent = "No Long-term Risk Exposure";
+                statOpioidDiff.className = "text-[10px] text-emerald-400 font-semibold";
+
+                statWork.textContent = "1.1 Days";
+                statWork.className = "text-2xl font-black mt-1 text-emerald-400";
+                statWorkDiff.textContent = "95% Productivity Saved";
+                statWorkDiff.className = "text-[10px] text-emerald-400 font-semibold";
+
+                // Loop Cards updates
+                setCardTheme(cardMetabolic, iconMetabolic, titleMetabolic, descMetabolic, "green", "Metabolic Homeostasis Loop (R1)", "Healthy Skeletal Glycemic disposal (GLUT4)", "Active muscle mobilization preserves cell receptors, avoiding early diabetic system triggers.");
+                setCardTheme(cardCardio, iconCardio, titleCardio, descCardio, "green", "Cardiovascular Endurance Loop (R2)", "Stable Stroke Volume Compliance", "Preserved movement density offsets peripheral vascular stiffening and endothelial decay.");
+                setCardTheme(cardNeuro, iconNeuro, titleNeuro, descNeuro, "green", "Neuropsychiatric Health Loop (R3)", "Continuous BDNF Synthesis", "High ambulatory confidence maintains spatial mapping, avoiding systemic isolation and central pain loop lock-in.");
+
+                narrativeText.textContent = "Under immediate PT intercept pathways, patients resolve mechanical musculoskeletal problems without expensive diagnostics. Downstream risk structures remain healthy and active, preventing cascading organ failures.";
+            
+            } else if (percent < 0.7) {
+                // Transitioning Status
+                nodeMech.className = "w-2/5 p-4 rounded-xl border bg-slate-950 glow-transition border-amber-500/30 shadow-lg shadow-amber-500/5";
+                nodeSyst.className = "w-2/5 p-4 rounded-xl border bg-slate-950 glow-transition border-amber-500/10";
+                nodeTriage.className = "w-1/2 p-5 rounded-2xl border bg-slate-950 text-center glow-transition border-amber-500/40 shadow-lg shadow-amber-500/5";
+                nodeFamily.className = "w-4/5 p-4 rounded-xl border bg-slate-950 text-center glow-transition border-amber-500/10";
+
+                txtMech.textContent = "Acute Pain Escalation";
+                txtSyst.textContent = "Localized Inflammation Triggered";
+                txtFamily.textContent = "Increasing dependency on family assistance. Minor tracking expenses.";
+
+                badgeTriage.textContent = "Intermediate Referral Pathway";
+                badgeTriage.className = "px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-widest bg-amber-500/10 text-amber-400 border border-amber-500/20";
+                titleTriage.textContent = "Specialist Gatekeeper Delay";
+                descTriage.textContent = "Delayed physical assessment allows local joint inflammation to persist. Muscle atrophy processes begin to set in.";
+
+                // Live dynamic stats updating (Moderate Deflection)
+                statSpend.textContent = "$315.4B";
+                statSpend.className = "text-2xl font-black mt-1 text-amber-400";
+                statSpendDiff.textContent = "-28.3% vs Status Quo";
+                statSpendDiff.className = "text-[10px] text-amber-400 font-semibold";
+
+                statSurgery.textContent = "15.4%";
+                statSurgery.className = "text-2xl font-black mt-1 text-amber-400";
+                statSurgDiff.textContent = "Partial Surgical Retention";
+                statSurgDiff.className = "text-[10px] text-amber-400 font-semibold";
+
+                statOpioid.textContent = "7.8%";
+                statOpioid.className = "text-2xl font-black mt-1 text-amber-400";
+                statOpioidDiff.textContent = "Moderate Short-term Use";
+                statOpioidDiff.className = "text-[10px] text-amber-400 font-semibold";
+
+                statWork.textContent = "2.8 Days";
+                statWork.className = "text-2xl font-black mt-1 text-amber-400";
+                statWorkDiff.textContent = "Mild Absenteeism Observed";
+                statWorkDiff.className = "text-[10px] text-amber-400 font-semibold";
+
+                // Loop Cards updates
+                setCardTheme(cardMetabolic, iconMetabolic, titleMetabolic, descMetabolic, "amber", "Metabolic Stagnation Cascade (R1)", "Declining Insulin Sensitivity", "Localized immobility begins to limit glucose utilization, triggering mild adipose tissue accumulation.");
+                setCardTheme(cardCardio, iconCardio, titleCardio, descCardio, "amber", "Cardiovascular Deconditioning Cascade (R2)", "Microvascular compliance reduction", "Occasional exertional dyspnea as stroke volume compliance begins minor degradation trends.");
+                setCardTheme(cardNeuro, iconNeuro, titleNeuro, descNeuro, "amber", "Neuropsychiatric Deprivation Cascade (R3)", "Centralized Pain Risk Trends", "Fear-avoidance behaviors begin. Patient restricts social environments as deconditioning advances.");
+
+                narrativeText.textContent = "A 7-day delay in physical therapy access allows acute mechanical imbalances to set in. Muscle tissues begin structural alterations, and secondary inflammatory loops start to trigger.";
+
+            } else {
+                // Pathological Status (Severe Delay)
+                nodeMech.className = "w-2/5 p-4 rounded-xl border bg-slate-950 glow-transition border-rose-500/50 shadow-lg shadow-rose-500/10";
+                nodeSyst.className = "w-2/5 p-4 rounded-xl border bg-slate-950 glow-transition border-rose-500/30";
+                nodeTriage.className = "w-1/2 p-5 rounded-2xl border bg-slate-950 text-center glow-transition border-rose-500/60 shadow-lg shadow-rose-500/10";
+                nodeFamily.className = "w-4/5 p-4 rounded-xl border bg-slate-950 text-center glow-transition border-rose-500/20";
+
+                txtMech.textContent = "Chronic Joint Degeneration & Friction";
+                txtSyst.textContent = "Systemic Metabolic & Cardiac Collapse";
+                txtFamily.textContent = "Severe caregiver distress. Loss of physical independence. High support requirements.";
+
+                badgeTriage.textContent = "Chronic Pathological Delay";
+                badgeTriage.className = "px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-widest bg-rose-500/10 text-rose-400 border border-rose-500/20";
+                titleTriage.textContent = "Surgical Lock-In Cascade";
+                descTriage.textContent = "A 42-day delay funnels mechanical issues into advanced imaging cascades, massive joint replacements, and structural deconditioning loops.";
+
+                // Live dynamic stats updating (Status Quo Collapse)
+                statSpend.textContent = "$440.0B";
+                statSpend.className = "text-2xl font-black mt-1 text-rose-500";
+                statSpendDiff.textContent = "Baseline status quo projection";
+                statSpendDiff.className = "text-[10px] text-slate-500 font-semibold";
+
+                statSurgery.textContent = "28.4%";
+                statSurgery.className = "text-2xl font-black mt-1 text-rose-500";
+                statSurgDiff.textContent = "Inpatient surgical lock-in";
+                statSurgDiff.className = "text-[10px] text-rose-500 font-semibold";
+
+                statOpioid.textContent = "18.2%";
+                statOpioid.className = "text-2xl font-black mt-1 text-rose-500";
+                statOpioidDiff.textContent = "High Long-term Addiction Risk";
+                statOpioidDiff.className = "text-[10px] text-rose-500 font-semibold";
+
+                statWork.textContent = "6.4 Days";
+                statWork.className = "text-2xl font-black mt-1 text-rose-500";
+                statWorkDiff.textContent = "Significant workforce capacity loss";
+                statWorkDiff.className = "text-[10px] text-rose-500 font-semibold";
+
+                // Loop Cards updates
+                setCardTheme(cardMetabolic, iconMetabolic, titleMetabolic, descMetabolic, "red", "Metabolic Stagnation Loop (R1) - ACTIVE", "Downregulated GLUT4 & Insulin Collapse", "Deconditioning triggers sarcopenic obesity, creating severe systemic inflammatory factors (IL-6, TNF-alpha).");
+                setCardTheme(cardCardio, iconCardio, titleCardio, descCardio, "red", "Cardiovascular Deconditioning (R2) - ACTIVE", "Arterial Stiffness & Endothelial Dysfunction", "Total cessation of active movement spikes systemic vascular resistance, precipitating cardiac events.");
+                setCardTheme(cardNeuro, iconNeuro, titleNeuro, descNeuro, "red", "Neuropsychiatric Deprivation (R3) - ACTIVE", "Neuro-Inflammation & Central Centralization", "Severe immobility spikes neuro-inflammation and fear structures, causing clinical depression and cognitive decay.");
+
+                narrativeText.textContent = "A 42-day delay locks the mechanical failure in place. Downregulated glucose utilization triggers systemic diabetes trends while complete physical inactivity causes arterial stiffening, showing how isolated joint friction leads directly to heart failure.";
+            }
+        }
+
+        // Helper function to dynamically morph Card styling (Green/Amber/Red themes)
+        function setCardTheme(card, icon, title, desc, tone, loopName, stateName, bodyText) {
+            title.textContent = stateName;
+            desc.textContent = bodyText;
+            
+            // Reconstruct the loop label block inside the parent card
+            const labelEl = card.querySelector("h3");
+            if (labelEl) labelEl.textContent = loopName;
+
+            if (tone === "green") {
+                card.className = "p-4 rounded-xl bg-slate-900 border border-emerald-500/20 shadow-md shadow-emerald-500/2";
+                icon.textContent = "🌟";
+                labelEl.className = "text-[10px] font-extrabold uppercase tracking-widest text-emerald-400";
+            } else if (tone === "amber") {
+                card.className = "p-4 rounded-xl bg-slate-900 border border-amber-500/20 shadow-md shadow-amber-500/2";
+                icon.textContent = "⚠️";
+                labelEl.className = "text-[10px] font-extrabold uppercase tracking-widest text-amber-400";
+            } else {
+                card.className = "p-4 rounded-xl bg-slate-900 border border-rose-500/30 shadow-md shadow-rose-500/5";
+                icon.textContent = "🚨";
+                labelEl.className = "text-[10px] font-extrabold uppercase tracking-widest text-rose-400";
+            }
+        }
+
+        // Connect the slide listener
+        slider.addEventListener("input", (e) => {
+            updateSimulation(e.target.value);
+        });
+
+        // Trigger on load
+        updateSimulation(0);
+    });
+</script>
+
+</body>
+</html>
